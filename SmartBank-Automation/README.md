@@ -1,12 +1,10 @@
-# SmartBank Automation
+# bank-automation
 
-Project scaffold for SmartBank UI automation.
+Project scaffold for bank automation UI tests.
 
 ## Structure
 
 - `pages/` page objects
 - `tests/` automated test modules
 - `utils/` shared helpers
-- `testdata/` JSON fixtures
 - `reports/` generated test reports
-- `screenshots/` captured screenshots
